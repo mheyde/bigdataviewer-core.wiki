@@ -1,2 +1,2 @@
 Welcome to the bigdataviewer-core wiki!
-[[:Version 1:]]
+[[Volume Renderer Version 1]]
